@@ -1,0 +1,585 @@
+{
+    "id":  "pl",
+    "lang":  "pl",
+    "front":  [
+                  "Moja historia",
+                  "Od Beeckerwerth aż do Ciebie",
+                  "❧",
+                  "Dla Karoliny",
+                  "Do przeczytania w rodzinnych stronach – Boże Narodzenie 2026",
+                  "od Marcela"
+              ],
+    "chapters":  [
+                     {
+                         "label":  "Wstęp",
+                         "title":  "Zanim zaczniesz",
+                         "paras":  [
+                                       {
+                                           "x":  "Kochana Karolino,"
+                                       },
+                                       {
+                                           "x":  "tak bardzo interesujesz się mną i moim życiem, a to znaczy dla mnie więcej, niż potrafię wyrazić jednym zdaniem. Dlatego usiadłem i spisałem wszystko – od moich narodzin aż do chwili, w której się odnaleźliśmy. Wczoraj jeździliśmy jeszcze razem po Duisburgu i pokazałem Ci wszystkie te miejsca. Teraz dostajesz do nich historie."
+                                       },
+                                       {
+                                           "x":  "Przeczytaj je w spokoju, tam, w swoich rodzinnych stronach, z filiżanką herbaty i czasem tylko dla siebie. Niektóre są zabawne, niektóre trudne, a o niektórych od lat nikomu nie opowiadałem."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 1",
+                         "title":  "Lalli i Rarah",
+                         "paras":  [
+                                       {
+                                           "x":  "Urodziłem się 20 marca 1986 roku w Duisburgu, w dzielnicy Beeckerwerth. Moi rodzice byli wtedy bardzo młodzi, mieli zaledwie po osiemnaście lat, i był to chyba dość szalony czas. Moja mama zaczęła wtedy pracować w domu spokojnej starości, a tata był zatrudniony w Thyssenie, w koksowni, tam gdzie odlewano stal."
+                                       },
+                                       {
+                                           "x":  "O ile wiem, najpierw mieszkaliśmy w małym mieszkaniu przy Wallpotzheimer Straße 5. Później przeprowadziliśmy się do domu na tej samej ulicy, pod numer 85, gdzie mieszkaliśmy mniej więcej trzy lata. Tata dużo wtedy pracował, a mama opiekowała się mną – razem ze swoją ówczesną najlepszą przyjaciółką Mariettą. Marietta miała córkę Sarę, która była dokładnie w moim wieku. Byliśmy wtedy jak rodzeństwo."
+                                       },
+                                       {
+                                           "x":  "Nasze mamy ciągle gdzieś z nami jeździły. Pamiętam szalone wieczory w McDonald’s: na zewnątrz było już ciemno, nasze mamy siedziały razem, gadały i świetnie się bawiły, a my mogliśmy jeszcze się bawić i ogromnie cieszyliśmy się, że wszystko mamy tylko dla siebie. Często zabierano nas też na siłownię. Siedzieliśmy tam za ladą, bawiliśmy się kalkulatorem, a wszyscy byli nami zachwyceni."
+                                       },
+                                       {
+                                           "x":  "To był cudowny czas. Jako dziecko miałem się bardzo dobrze i mam z tamtych lat same dobre wspomnienia. Pamiętam też, że nie potrafiliśmy poprawnie wymówić swoich imion. Sara zawsze nazywała mnie „Lalli”, a ponieważ ja nie umiałem powiedzieć „S”, wołałem na nią „Rarah”. Są nawet nagrania z tamtych czasów, gdzieś na starej kasecie – ale nie oglądałem ich od dwudziestu pięciu lat."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 2",
+                         "title":  "Kiedy drogi się rozchodzą",
+                         "paras":  [
+                                       {
+                                           "x":  "Potem przyszedł czas szkoły. Sara i ja chodziliśmy do tej samej szkoły, ale do różnych klas. Mniej więcej po roku mama rozstała się z tatą i poznała nowego mężczyznę. Od tej pory nie miała już tyle czasu dla swojej przyjaciółki, a Sara i ja nagle też mieliśmy innych przyjaciół. Ja grałem z chłopakami na ulicy w hokeja, ona spędzała czas z innymi dziewczynami. Nasze drogi trochę się rozeszły – i moje życie też zaczęło się mocno zmieniać."
+                                       },
+                                       {
+                                           "x":  "Mamy właściwie już przy mnie nie było, a opiekowały się mną babcie. Dużo czasu spędzałem poza domem i tak naprawdę chciałem tylko wychodzić z przyjaciółmi."
+                                       },
+                                       {
+                                           "x":  "Tata w międzyczasie też kogoś poznał i mi ją przedstawił. Miała starszą córkę, z którą świetnie się dogadywałem i która stała się moją starszą siostrą."
+                                       },
+                                       {
+                                           "x":  "Do dziś dokładnie pamiętam, jak pewnego dnia przyszli ludzie z urzędu ds. młodzieży. Zawołano mnie z podwórka i zapytano, z kim wolę mieszkać: z babcią czy z tatą? Wybrałem tatę, bo wprowadził się z moją macochą i nową siostrą do naszego domu. Od tej pory znowu miałem swój pokój, starszą siostrę – tak jak mój ówczesny najlepszy przyjaciel, a obie siostry też świetnie się ze sobą dogadywały – i jakoś odzyskałem swoje życie. To był fajny czas na początku lat dziewięćdziesiątych i kochałem go."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 3",
+                         "title":  "Moja starsza siostra",
+                         "paras":  [
+                                       {
+                                           "x":  "Moja starsza siostra zabierała mnie wszędzie. Na łyżwy do hali lodowej, gdzie nagle stałem w centrum uwagi wśród wszystkich nastolatków, albo na koncerty – Michaela Jacksona, a nawet Kelly Family! Pokazała mi, jak obchodzić się ze starszymi ludźmi, i dużo się od niej nauczyłem. To przy niej trochę wyrosłem z dziecka i stałem się nastolatkiem. Wybrałem sobie własny zespół – East 17 – zacząłem się fajnie ubierać i w szkole coraz bardziej mnie zauważano."
+                                       },
+                                       {
+                                           "x":  "Z tatą też miałem bardzo dobre relacje, a z macochą tym bardziej. Dużo razem robiliśmy: chodziliśmy na basen, jeździliśmy gokartami i wiele więcej. To są rzeczy, które pamiętam."
+                                       },
+                                       {
+                                           "x":  "W weekendy bywałem u mamy – szczerze mówiąc niezbyt chętnie, bo zawsze musiałem tam się uczyć do szkoły. Mimo to przeżyliśmy też razem wiele fajnych chwil."
+                                       },
+                                       {
+                                           "x":  "Moją bezpieczną przystanią była w tym czasie babcia ze strony taty. Nigdzie nie czułem się bezpieczniej i lepiej niż u niej. Do dziś jest jedną z najukochańszych osób, jakie znam. Dziadkowie mieli miejsce na kempingu w Bocholt, gdzie każdego lata spędzałem co najmniej dwa tygodnie wakacji, razem z moją kuzynką."
+                                       },
+                                       {
+                                           "x":  "Raz pojechałem z tatą, macochą, siostrą i jej przyjaciółką busem Volkswagena na wakacje do Hiszpanii, do Lancii. Tych wakacji też nigdy nie zapomnę. Było super być tam z nimi. Nawet jeśli nie pamiętam już dokładnie, co wszystko robiliśmy, do dziś chętnie je wspominam."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 4",
+                         "title":  "Nowy początek w Meiderich",
+                         "paras":  [
+                                       {
+                                           "x":  "Czas mijał i byłem już w czwartej klasie. Mama nie była zadowolona z sytuacji. Razem z ojczymem postanowili wziąć nowe mieszkanie z pokojem dla dziecka i zabrać mnie do siebie. Miałem wtedy mniej więcej dziewięć lat i przeprowadziliśmy się do innej dzielnicy: Duisburg-Meiderich. Mnie też to cieszyło, bo oczywiście bardzo tęskniłem za mamą."
+                                       },
+                                       {
+                                           "x":  "Mieszkanie znajdowało się przy Neustraße 38, na poddaszu. Od tego momentu moje życie znowu zmieniło się całkowicie i miało stać się bardziej uporządkowane. W połowie semestru musiałem zmienić szkołę i z powodu tej sytuacji cofnięto mnie z czwartej do trzeciej klasy. Na początku wszystko było super, miałem nowy, duży pokój – który zresztą widziałaś już kiedyś na zdjęciu."
+                                       },
+                                       {
+                                           "x":  "Potem nadszedł dzień, w którym musiałem iść do nowej szkoły. Byłem niesamowicie zdenerwowany, jak tam będzie i czy mnie zaakceptują. Pamiętam, jak wszedłem do nowej klasy i musiałem przedstawić się przed wszystkimi: kim jestem i czym się zajmuję. Było to dla mnie bardzo nieprzyjemne, ale chyba poszło mi całkiem dobrze, bo wszyscy byli bardzo zaciekawieni i chcieli ze mną rozmawiać. Nauczycielka powiedziała, żebym usiadł obok chłopaka o imieniu Marcel – bo mieliśmy tak samo na imię. Od razu się zaprzyjaźniliśmy i to z nim spędzałem tam najwięcej czasu."
+                                       },
+                                       {
+                                           "x":  "Ale najpierw musiałem przetrwać ten pierwszy dzień. Zauważyłem, jak wszyscy o mnie rozmawiali, kiedy siadałem. A tuż przed pierwszą przerwą podeszły do mnie nagle dwie dziewczyny, Natalie i Jana, i każda z nich dała mi list. Oczywiście widziało to wielu, i od razu zaczęły się plotki. Poszedłem z Marcelem na przerwę, żeby razem przeczytać te listy. Oczywiście były to listy miłosne – od obu! Nigdy wcześniej czegoś takiego nie dostałem i byłem kompletnie onieśmielony. Na żaden z tych listów nie odpowiedziałem. Ale Marcel, Jana, Natalie i ja umówiliśmy się jeszcze tego samego dnia na popołudnie."
+                                       },
+                                       {
+                                           "x":  "Staliśmy się prawdziwą paczką. Ta trójka pokazała mi, co można robić w Meiderich. Wspinaliśmy się na górki, terroryzowaliśmy wszystkie place zabaw, budowaliśmy szałasy i wiele więcej. A kiedy pewnego razu nie wiedzieliśmy, co robić, pokazałem im, jak gra się w hokeja. Od tej pory graliśmy w niego także tam regularnie."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 5",
+                         "title":  "Wyprawy w nieznane",
+                         "paras":  [
+                                       {
+                                           "x":  "Mimo wszystko ciągle ciągnęło mnie z powrotem do Beeckerwerth, gdzie dorastałem i gdzie mieszkali wszyscy moi pozostali przyjaciele. Czterdzieści pięć minut jechałem tam autobusem, zwykle obładowany rolkami, kijem i wszystkim, co do tego potrzebne, żeby pograć z przyjaciółmi w hokeja."
+                                       },
+                                       {
+                                           "x":  "Komórek wtedy jeszcze nie było, więc każda podróż była wyprawą w nieznane. Chodziłem od drzwi do drzwi, dzwoniłem i pytałem, kto jest w domu i czy ktoś wyjdzie. Były dni, kiedy po prostu siedziałem sam na ulicy i czekałem, aż ktokolwiek wyjdzie. Tata nie mieszkał już w naszym starym domu, ale babcia w razie potrzeby wciąż tam była."
+                                       },
+                                       {
+                                           "x":  "Czas mijał i koniec szkoły podstawowej się zbliżał. Trafiłem do szkoły realnej w Beeck i zaczął się kolejny nowy etap życia. Od tej pory wszystko się wymieszało: z Meiderich nikt nie poszedł do tej szkoły, za to było tam kilku znajomych z Beeckerwerth. Mimo to poznałem głównie nowych przyjaciół. Wolny czas nadal dzieliłem – między Janę, Natalie i Marcela w Meiderich a moich przyjaciół w Beeckerwerth, do których wciąż jeździłem autobusem."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 6",
+                         "title":  "Patrice",
+                         "paras":  [
+                                       {
+                                           "x":  "Jednej osoby z Meiderich jeszcze nie wspomniałem: Patrice’a. Był raczej trudnym dzieckiem. Mimo to często pozwalaliśmy mu się z nami bawić, nawet jeśli często sprawiał kłopoty."
+                                       },
+                                       {
+                                           "x":  "W wakacje często nocowałem u Marcela. Jego rodzina była dla mnie wtedy już jak druga rodzina. Ma dwie młodsze siostry, które były dla mnie jak moje własne młodsze siostry, a jego mama, która sama wychowywała całą trójkę, była dla mnie prawie jak matka."
+                                       },
+                                       {
+                                           "x":  "To był mniej więcej czas, kiedy wyszło PlayStation. Pewnego wieczoru siedzieliśmy u niego i graliśmy, kiedy nagle zadzwonił telefon. Jego mama odebrała i nagle zrobiła się zupełnie cicha. Nie wiedzieliśmy, co się dzieje, dopóki nie odłożyła słuchawki i nie powiedziała, że musi z nami porozmawiać. Dzwoniła nasza dawna wychowawczyni. Zapraszała na pogrzeb."
+                                       },
+                                       {
+                                           "x":  "Mama Marcela powiedziała nam, że stało się coś strasznego: nasz przyjaciel Patrice, mając zaledwie dziesięć lat, odebrał sobie życie. To był ogromny szok, który musieliśmy najpierw przetrawić. Chcieliśmy wiedzieć więcej, a ona opowiedziała, że powiesił się na pasku w szafie w swoim pokoju. Zmarł wskutek złamania karku, nie udusił się, i był podobno od razu martwy – co jednak było dla nas marną pociechą. Napisał list pożegnalny do rodziców. Podobno chodziło o to, że w ogóle się nim nie zajmowali, a ojciec zawsze go bił, kiedy wypił."
+                                       },
+                                       {
+                                           "x":  "Wiedzieliśmy, że jego rodzice byli dziwni, ale czegoś takiego nigdy byśmy się nie spodziewali. Nagle zrozumieliśmy też jego zachowanie wobec nas. W tamtej chwili mieliśmy jakieś poczucie winy – a mimo to nie zdołaliśmy pójść na jego pogrzeb."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 7",
+                         "title":  "PlayStation, Ren i boiska żużlowe",
+                         "paras":  [
+                                       {
+                                           "x":  "Czas płynął dalej i zaczęliśmy naprawdę dużo przebywać poza domem. Gry wideo zawsze mnie interesowały, a dzięki Nintendo i PlayStation po raz pierwszy miałem do nich prawdziwy dostęp. Marcel i ja jeździliśmy z Meiderich przez Landschaftspark, który był wtedy właśnie budowany, aż do Toys“R”Us, gdzie – jak wszystkie inne dzieciaki – graliśmy w sklepie na konsolach. W końcu dostałem nawet własne Nintendo."
+                                       },
+                                       {
+                                           "x":  "W Beeckerwerth też nadal bywałem. Często rozbijaliśmy namioty w ogrodach u przyjaciół, graliśmy na PlayStation albo oglądaliśmy filmy na DVD. Tata oddał w międzyczasie dom i został gospodarzem obiektu – boiska piłkarskiego z kortami tenisowymi, w klubie VfvB Ruhrort-Laar. Kiedy byłem w Beeckerwerth, często tam nocowałem, żeby móc dłużej zostać na dworze."
+                                       },
+                                       {
+                                           "x":  "Z przyjaciółmi często bywałem nad Renem. Budowaliśmy szałasy, rozpalaliśmy ogniska, graliśmy w FIFĘ na PlayStation, wypalaliśmy gry, ściągaliśmy filmy z sieci, dużo jeździliśmy na deskorolce i graliśmy w Tony’ego Hawka. Wielu przyjaciół uważało, że to super, że mamy boisko, bo mogliśmy tam w każdej chwili grać w piłkę albo w tenisa."
+                                       },
+                                       {
+                                           "x":  "Tata nie miał wtedy już tyle czasu, bo ciągle był zajęty na obiekcie, a w międzyczasie miał jeszcze inne prace. Ale to właśnie tam nauczył mnie jeździć samochodem – starym Nissanem Sunny. Boiska były wtedy jeszcze żużlowe i trzeba było je regularnie wyrównywać kratą. Krata była przyczepiona z tyłu auta, a ponieważ był to teren prywatny, mogłem jeździć. Tak więc wyrównywałem boiska, malowałem linie i czułem się niesamowicie dorosły."
+                                       },
+                                       {
+                                           "x":  "Moja starsza siostra miała wtedy swojego pierwszego stałego chłopaka, Mirko Nowaka, który grał tam w piłkę. Jego młodszy brat René był w moim wieku, świetnie się dogadywaliśmy, często razem graliśmy i dużo robiliśmy. Wieczorami zawsze spotykaliśmy się na rundkę FIFY 98 i mieliśmy mnóstwo zabawy – czasem nawet tata grał z nami."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 8",
+                         "title":  "Na lód",
+                         "paras":  [
+                                       {
+                                           "x":  "Dobry kolega z Beeckerwerth zaczął nagle grać w hokeja na lodzie w Moers i opowiedział mi o tym, kiedy u niego nocowałem. Kiedy mama odebrała mnie następnego dnia, razem przekonaliśmy ją, żebym ja też mógł spróbować. Kilka tygodni później pojechaliśmy na pierwszy trening. Znów zaczął się etap, który miał zmienić moje życie."
+                                       },
+                                       {
+                                           "x":  "Pierwszy trening był dziwny. Wszyscy świetnie jeździli na łyżwach, a ja tylko trochę – z łyżwiarstwa z moją starszą siostrą. Grać umiałem, ale jeździć musiałem się dopiero nauczyć. Właściwie zacząłem o wiele za późno, ale trenerzy widzieli, że bardzo szybko robię bardzo duże postępy. To motywowało mnie, żeby grać dalej."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 9",
+                         "title":  "Wypadek",
+                         "paras":  [
+                                       {
+                                           "x":  "Poza tym moje życie toczyło się na razie dalej, a ja dorastałem. W pewnym momencie zacząłem spotykać się też z kolegami z klasy. Był tam znowu jakiś Marcel, z którym całkiem dobrze się rozumiałem. Pewnego wieczoru odprowadził mnie na autobus i doszło do strasznego wypadku."
+                                       },
+                                       {
+                                           "x":  "Właśnie wsiadłem do swojego autobusu, kiedy po drugiej stronie ulicy przyjechał jego. Wybiegł zza autobusu, a samochód, który wyprzedzał autobus z prędkością siedemdziesięciu kilometrów na godzinę, uderzył w niego z całą siłą. Widziałem wszystko: jak wyleciał w powietrze jak lalka i uderzył o ziemię. Wszędzie była krew, był nieprzytomny, całą twarz miał zmiażdżoną. Od razu zrobiło mi się niedobrze."
+                                       },
+                                       {
+                                           "x":  "Bardzo szybko zabrano go do szpitala, a mnie odwieziono do domu. W domu wciąż byłem w szoku i przez cały tydzień nie mogłem chodzić do szkoły. Miał połamane wszystkie kości twarzy i tułowia, wybite wszystkie zęby, a nos trzeba było zrekonstruować. Ale najważniejsze było to, że przeżył, a lekarze wszystko naprawili."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 10",
+                         "title":  "Nowa szkoła",
+                         "paras":  [
+                                       {
+                                           "x":  "Czas biegł dalej i przed siódmą klasą musiałem opuścić szkołę realną. Miałem szczęście, że moja babcia pracowała w innej szkole i dzięki temu dostałem tam miejsce. Znów zaczął się decydujący etap życia."
+                                       },
+                                       {
+                                           "x":  "Szkoła składała się w około 95 procentach z uczniów o zagranicznych korzeniach, a ja trafiłem do klasy, która na początku wydawała mi się bardzo toksyczna. Myślałem, że nigdy nie znajdę tam przyjaciół. Nie bardzo wiedziałem, jak się zachowywać, i pierwszego dnia byłem bardzo niepewny. Ale na przerwie zaproszono mnie do gry w ping-ponga i znalazłem kontakt z innymi."
+                                       },
+                                       {
+                                           "x":  "Czwartego dnia doszło do wielkiej bójki: chłopak z dziesiątej klasy chciał ukraść nam piłkę. Znokautowałem go – i potem pół szkoły chciało mnie dopaść. Od razu pomyślałem: to koniec, już nigdy tam nie pójdę. Ale ku mojemu zaskoczeniu w mojej klasie przyjęto to wcale nie źle. Wszyscy byli zachwyceni, że tak się obroniłem, i nagle miałem kilku przyjaciół. Zostałem zaakceptowany przez wszystkich i w szkole na razie wszystko szło do przodu."
+                                       },
+                                       {
+                                           "x":  "W hokeju też robiłem wielkie postępy i byłem coraz lepszy, choć z tego okresu niewiele już pamiętam."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 11",
+                         "title":  "Dzikie lata",
+                         "paras":  [
+                                       {
+                                           "x":  "W nowej szkole bardzo szybko przykleiłem się do ludzi, którzy być może nie byli najlepszym towarzystwem. Przede wszystkim do kolegi o imieniu Pascal. Z Vanessą i Svenją z naszej klasy znów stworzyliśmy małą grupę, a Marcel z czasów podstawówki też czasem do nas dołączał, chociaż nie chodził do naszej szkoły."
+                                       },
+                                       {
+                                           "x":  "Razem mieliśmy w głowach właściwie tylko głupoty. Weekendy zawsze spędzaliśmy u Pascala i tam nocowaliśmy. Miał altankę w ogrodzie, w której imprezowaliśmy, a potem w niej spaliśmy. Jego rodzicom, szczerze mówiąc, wszystko było obojętne, więc mogliśmy robić, co chcieliśmy – a ponieważ wcześnie weszliśmy w okres dojrzewania, właśnie to robiliśmy. Czasem wychodziliśmy w nocy, niszczyliśmy samochody, podpalaliśmy kosze na śmieci albo eksperymentowaliśmy z fajerwerkami."
+                                       },
+                                       {
+                                           "x":  "To był też czas, kiedy pojawiły się pierwsze komórki. Oczywiście musieliśmy od razu wypróbować na mojej Nokii 5110 sekstelefon. Ta zabawa kosztowała nas 1500 euro, a mój telefon był zablokowany przez miesiąc. Ale to było doświadczenie – i było też zabawnie."
+                                       },
+                                       {
+                                           "x":  "Poza tym był to po prostu czas dorastania i robiliśmy dziwne rzeczy: kąpaliśmy się nago w basenie i przeprowadzaliśmy wszystkie te sprośne eksperymenty, które wymyślają dojrzewający chłopcy. Było to naprawdę dość prymitywne i moi rodzice nigdy nie byli zadowoleni, że mam takich znajomych. Ale mimo wszystko to był fajny czas."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 12",
+                         "title":  "Ciepła woda przy Mühlenweide",
+                         "paras":  [
+                                       {
+                                           "x":  "Trochę później, kiedy byliśmy już prawdziwymi nastolatkami, pojechałem z kuzynką i kolegą do Ruhrort nad Mühlenweide na ryby. Siedzieliśmy przy wylocie pomp elektrowni, a on opowiadał, że woda jest tam wyjątkowo ciepła i dlatego przyciąga ryby. Jakoś wpadłem na pomysł, żeby po prostu wskoczyć – i rzeczywiście: była całkiem ciepła!"
+                                       },
+                                       {
+                                           "x":  "Uznaliśmy to za tak zabawne, że następnego dnia umówiliśmy się tam na pływanie. Nie trwało długo, a z naszej trójki zrobiła się ogromna grupa około trzydziestu, czterdziestu nastolatków, która od tej pory spotykała się tam każdego lata w wakacje: żeby pływać, flirtować, imprezować i po prostu świetnie spędzać czas. Do tego dołączył pobliski dom dla dziewcząt, więc mieliśmy dobrze wymieszaną grupę."
+                                       },
+                                       {
+                                           "x":  "Ten czas też przeleciał jak z bicza strzelił, bo prawie nie miałem już czasu – hokej był w moim życiu coraz bardziej obecny. Ciągle miałem treningi i w końcu wypatrzono mnie podczas meczu reprezentacji. Zmieniłem wtedy klub, żeby rozpocząć zawodową karierę, i przez długi czas jeździłem po całych Niemczech. To też był szalony czas, w którym poznałem wielu ludzi i który bardzo pomógł mi stać się samodzielnym."
+                                       },
+                                       {
+                                           "x":  "Jednocześnie z kolegami ze szkoły dużo siedziałem przy komputerze albo przesiadywałem w kafejkach internetowych. Graliśmy w Counter-Strike’a, nawet całkiem skutecznie w lidze, i moje dni nagle wyglądały zupełnie inaczej. W weekendy chodziliśmy imprezować do Soundgarden w Duisburgu, bo tam wpuszczano od szesnastu lat. Właściwie w ogóle nie sprawdzano, więc byliśmy tam już w wieku piętnastu lat i przetańczyliśmy pierwsze całe noce."
+                                       },
+                                       {
+                                           "x":  "Cały czas mieszkałem u rodziców. W pewnym momencie przeprowadziliśmy się z Neustraße 38 kilka ulic dalej, do domu, który całkowicie wyremontowaliśmy."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 13",
+                         "title":  "Majorka – czyli: gdzie jest moja kuzynka?",
+                         "paras":  [
+                                       {
+                                           "x":  "Kiedy miałem piętnaście lat, byłem z babcią i kuzynką na wakacjach na Majorce, w Alcúdii. Właściwie piękne wakacje – z jednym małym incydentem."
+                                       },
+                                       {
+                                           "x":  "Pływaliśmy z kuzynką rowerem wodnym i trochę się pokłóciliśmy. Zeskoczyłem z roweru i powiedziałem, żeby płynęła dalej sama. Popłynąłem z powrotem na plażę i położyłem się na słońcu. Tylko że ona nie wracała. Babcia zaczęła panikować i zawiadomiła ratowników, ale kuzynki nigdzie nie było. Po godzinie bezskutecznych poszukiwań wszyscy byli zdenerwowani. Myśleliśmy, że zniosło ją na morze – a przecież rower wodny dawno leżał już na plaży."
+                                       },
+                                       {
+                                           "x":  "Tak strasznie się bałem, że utonęła i że to moja wina. Nie wiedziałem, jak wytłumaczę to cioci, i byłem w prawdziwej panice. Po dwóch i pół godziny nagle pojawiła się w taksówce! Zeskoczyła z roweru, zniosło ją w prawo, wyszła gdzieś z wody i poszła w złą stronę – pięć kilometrów, aż do innej miejscowości. Tam rozpytywała ludzi, a taksówkarz, który mówił po niemiecku, odwiózł ją z powrotem. Tej historii nikt z nas nigdy nie zapomni."
+                                       },
+                                       {
+                                           "x":  "W drodze powrotnej były jeszcze problemy z biletami i musiałem polecieć późniejszym lotem, który leciał tylko do Kolonii. Od razu powiedziałem babci, że nie musi się martwić, poradzę sobie. To było dziwne uczucie, kiedy one odleciały, a ja stałem zupełnie sam za granicą i musiałem sobie radzić. Ale wszystko się udało: wylądowałem w Kolonii, a rodzice mnie tam odebrali."
+                                       },
+                                       {
+                                           "x":  "W drodze do domu mieli dla mnie dobrą i złą wiadomość. Zawsze marzyłem o psie, a kiedy byłem na wakacjach, kupili owczarka niemieckiego. Nie do końca mój pierwszy wybór, ale w porządku. Zła wiadomość: dzień przed moim przyjazdem musieli go oddać. Właścicielka mieszkała obok i nagle nie chciała psa w domu. W umowie najmu nie było jednak nic na ten temat, dlatego było z tego powodu sporo kłótni. Doszło do tego, że rodzice postanowili się wyprowadzić. Zabawne było to, że akurat w domu, w którym mieszkaliśmy wcześniej, zwolniło się mieszkanie na pierwszym piętrze – i tam się wprowadziliśmy. Miałem wtedy około piętnastu lat."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 14",
+                         "title":  "Ognisko i wielkie marzenia",
+                         "paras":  [
+                                       {
+                                           "x":  "Hokej wciąż szedł pełną parą, a przede mną była zmiana klubu na Duisburg, żeby zacząć jako zawodowiec. To była znowu wielka zmiana, bo właśnie zdobyliśmy mistrzostwo i byliśmy na wyjeździe na zakończenie sezonu. Tam wezwał mnie sztab trenerski. Siedzieliśmy przy ognisku, a oni długo rozmawiali ze mną o mojej karierze: że widzą we mnie dużo, że mogę to osiągnąć, a może nawet kiedyś zajść naprawdę daleko. Bardzo wiele to dla mnie znaczyło, właśnie dlatego, że zacząłem tak późno."
+                                       },
+                                       {
+                                           "x":  "Zmiana klubu na Duisburg poszła gładko i mogłem rozegrać dwa mecze zawodowe w DEL, pierwszej lidze – aż do rozpoczęcia mojej nauki zawodu."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 15",
+                         "title":  "Dani – i spacer nad Renem",
+                         "paras":  [
+                                       {
+                                           "x":  "Znowu wielka zmiana i nagle wszystko było inaczej. Z pracą dawałem sobie dobrze radę, chociaż cierpiałem na ostry brak snu, bo obok nauki zawodu właściwie już tylko imprezowałem i chciałem korzystać z życia pełnymi garściami. Kobiety nagle nie były już tylko znajomościami, ale częścią mojego życia. Umówieni przez internet, poznani na imprezie – i nagle w moim życiu pojawiła się Dani. Moja pierwsza prawdziwa dziewczyna. Na początku dużo imprezowaliśmy i spędzaliśmy czas z przyjaciółmi."
+                                       },
+                                       {
+                                           "x":  "Potem przyszedł kolejny cios w moim życiu. Mniej więcej po roku spóźniał się jej okres i musieliśmy iść do ginekologa. Właściwie nie poszedłbym na tę wizytę, ale jej lekarz był na urlopie i musieliśmy jechać do lekarza zastępczego w centrum miasta. Poszedłem z nią, bo potem chcieliśmy jeszcze iść na zakupy."
+                                       },
+                                       {
+                                           "x":  "Pamiętam, jak czekałem na dole na ławce, a ona zeszła i spojrzała na mnie dziwnie spokojnie. Usiadła obok mnie i powiedziała, że jest w ciąży."
+                                       },
+                                       {
+                                           "x":  "Szok przeszedł przez całe moje ciało – ale nie negatywny. Oboje na początku nie wiedzieliśmy, co powiedzieć. Na zakupy już nie pojechaliśmy. Zamiast tego pojechaliśmy nad Ren, żeby w spokoju porozmawiać. Pamiętam, jak szliśmy w zachodzącym słońcu wzdłuż wału nad Renem i zaczęliśmy rozmawiać. Ja byłem w trakcie nauki zawodu, ona też, a oba terminy egzaminów wypadały dokładnie na wyliczony termin porodu. Nic tak naprawdę nie pasowało – ale usunięcie wydawało się złe. W tej chwili zrozumiałem, że nie mam już ochoty imprezować i zarywać nocy. Pomyślałem: jesteśmy teraz gotowi, damy radę i weźmiemy odpowiedzialność."
+                                       },
+                                       {
+                                           "x":  "Minęło kilka dni, zanim komukolwiek o tym powiedzieliśmy. Strasznie baliśmy się powiedzieć rodzicom, bo nie chcieliśmy, żeby ktoś namówił nas „rozsądną decyzją”, żebyśmy jednak tego nie robili. Po tygodniu zebraliśmy całą odwagę i powiedzieliśmy. Reakcje, tak jak się spodziewaliśmy, nie były szczególnie pozytywne, ale w końcu wszyscy pogodzili się z naszą decyzją. A my zrobiliśmy to, co musieliśmy: wyprowadziliśmy się z domu, wzięliśmy własne mieszkanie, stanęliśmy na własnych nogach i zajęliśmy się wszystkim."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 16",
+                         "title":  "Wzloty i upadki",
+                         "paras":  [
+                                       {
+                                           "x":  "W tym czasie przestałem grać w hokeja i przerwałem też naukę zawodu, bo wszystko razem było dla mnie za dużo i nie radziłem sobie już ze szkołą. Moim planem było od razu iść do pracy i zarabiać pieniądze. Nic jednak z tego nie wyszło, bo nie mogłem znaleźć pracy. Zostałem bezrobotny, Dani była zwolniona z obowiązków i musiała nadrobić egzamin końcowy po ciąży."
+                                       },
+                                       {
+                                           "x":  "Czas mijał. Co jakiś czas miałem drobne prace, ale nic stałego. Finansowo ledwo utrzymywaliśmy się na powierzchni, a to bardzo obciążało nasz związek. Nasz syn miał pół roku, kiedy rozstaliśmy się po raz pierwszy."
+                                       },
+                                       {
+                                           "x":  "Wziąłem sobie własne mieszkanie – co dziwne, tuż obok domu, w którym rodzice przez krótki czas ze mną mieszkali, bo znaliśmy jeszcze sąsiadów, a mieszkanie na dole było wolne. To był dziwny czas: nie byliśmy naprawdę rozstani, ale też nie naprawdę razem. Próbowałem to zakończyć i dwa razy spotkałem się z innymi kobietami, ale nigdy nie wyszło z tego nic więcej niż jedna noc, i ostatecznie zawsze lądowałem z powrotem u Dani. Dla mnie było jasne, że muszę zamieszkać dalej, żebyśmy nie mogli po prostu wieczorem przejść na drugą stronę i jednak spędzić razem nocy."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 17",
+                         "title":  "Oberhausen",
+                         "paras":  [
+                                       {
+                                           "x":  "Tutaj muszę na chwilę dopowiedzieć coś o moim tacie. Z Anją, moją macochą, miał jeszcze córkę: moją młodszą przyrodnią siostrę Leę – znasz ją z Instagrama. Miałem wtedy mniej więcej szesnaście lat. Chyba rok czy dwa lata później rozstał się z Anją i się rozwiódł, ale bardzo szybko miał nową partnerkę, Heidi, która mieszkała w Oberhausen."
+                                       },
+                                       {
+                                           "x":  "Kiedy rozstałem się z Dani i szukałem nowego mieszkania, mieszkałem u nich mniej więcej tydzień, w pokoju syna Heidi, Chrissiego, z którym bardzo, bardzo dobrze się dogaduję. Znowu miałem kogoś w rodzaju brata. Heidi miała też córkę, która również była do mnie bardzo przywiązana."
+                                       },
+                                       {
+                                           "x":  "I wtedy tata zapytał mnie, czy nie chciałbym przeprowadzić się do Oberhausen – pod nimi zwolniło się mieszkanie. Od razu chciałem i ustaliliśmy to: wprowadziłem się piętro pod nimi. Czułem się tam bardzo dobrze i świetnie dogadywałem się z Heidi i jej rodziną. Reszta mojej rodziny już nie tak bardzo, dlatego miała trudny start – ale w tym mogłem jej pomóc."
+                                       },
+                                       {
+                                           "x":  "Mieszkałem tam teraz, na razie rozstany z Dani, i zacząłem przekwalifikowanie zawodowe. Jakoś jednak ciągle do siebie pisaliśmy i dzwoniliśmy, także dlatego, że tak bardzo tęskniłem za synem. W pewnym momencie przyjechała z nim w odwiedziny – i po prostu została. I tak znów byliśmy razem."
+                                       },
+                                       {
+                                           "x":  "Funkcjonowało to bardzo dobrze. Ukończyłem przekwalifikowanie i dostałem na razie tylko pracę w Deutsche Post, bo przeszedłem już komisję poborową i miałem zostać powołany do Bundeswehry. Postanowiliśmy znów naprawdę zamieszkać razem i spróbować nowego początku. W końcu płaciliśmy za dwa mieszkania, a mieszkaliśmy tylko w jednym, a mały potrzebował uporządkowanego życia, bo miał iść do przedszkola."
+                                       },
+                                       {
+                                           "x":  "Znalazłem przepiękne mieszkanie na osiedlu, na którym było od razu przedszkole. Parter, duży ogród, z przodu jeszcze taras, a za ogrodem płynęła rzeka, w której można było nawet pływać."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 18",
+                         "title":  "Przed niczym",
+                         "paras":  [
+                                       {
+                                           "x":  "Właściwie od tej pory wszystko szło całkiem dobrze. Ale potem teściowa zaczęła robić problemy, bo chciała pożyczyć pieniądze, a ja jej nie dałem – sami przecież nie mieliśmy wiele. Tego dnia doszło do kłótni i po raz pierwszy się odezwałem. Pracowałem od rana do wieczora i uważałem to za bardzo niewdzięczne, bo już nieraz jej pomagałem, a ona wciąż nie miała dość. Myślę, że to był moment, w którym pęknięcie w naszym związku znów stało się wyczuwalne."
+                                       },
+                                       {
+                                           "x":  "Kilka tygodni później złamałem w pracy stopę. Mama pojechała ze mną do szpitala, gdzie dostałem gips. Właściwie z powodu ryzyka zakrzepicy powinienem był zostać tam dwa dni. Powiedziałem jednak, że moja żona może się mną opiekować w domu i robić mi zastrzyki, więc w końcu pozwolono mi wrócić do domu."
+                                       },
+                                       {
+                                           "x":  "Wróciłem do domu, a tam nikogo nie było. Czekałem i czekałem, robiło się coraz później, ale nikt nie przyszedł. Dzień minął. Następnego ranka zadzwoniłem do mamy, bo ledwo mogłem chodzić i potrzebowałem pomocy. Przyjechała i pomogła mi z zakupami i wszystkim innym. Tylko Dani wciąż nie było i wciąż się nie odzywała."
+                                       },
+                                       {
+                                           "x":  "Minął dokładnie tydzień, zanim dostałem odpowiedź – bardzo krótką, ale bardzo jednoznaczną. Miała nowego, który mieszkał daleko. Mam nie próbować się z nią kontaktować ani pytać o małego. Wszystko inne ona załatwi."
+                                       },
+                                       {
+                                           "x":  "W tamtej chwili stanąłem zupełnie przed niczym. Nie tylko, że mnie zostawiła i miała nowego – nie miałem już żadnej możliwości, żeby dowiedzieć się, co u małego."
+                                       },
+                                       {
+                                           "x":  "Mama była przy mnie i potem pojechaliśmy najpierw znowu na zakupy, bo potrzebowałem jedzenia. Przy kasie chciałem zapłacić, ale nie dało się. Na koncie nie było pokrycia, chociaż powinno tam być jeszcze około 1500 euro. Od razu zrobiło mi się niedobrze. W domu sprawdziłem bankowość internetową i co zobaczyłem? Wypłaciła wszystkie pieniądze i wzięła jeszcze 500 euro debetu. Zostałem z 500 euro długu i do końca miesiąca nie miałem już ani grosza."
+                                       },
+                                       {
+                                           "x":  "Psychicznie byłem całkowicie na dnie. Ale jak duże jeszcze będzie to obciążenie, nie mogłem wtedy nawet przypuszczać."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 19",
+                         "title":  "Delta, przyjaciele i sekretna miłość",
+                         "paras":  [
+                                       {
+                                           "x":  "Musiałem jakoś poradzić sobie sam, ze złamaną nogą i wszystkim. Rodzice mi pomogli i wprowadziłem się do nowego mieszkania – dokładnie tego, w którym później mieszkałem, kiedy dużo imprezowałem (z pielęgniarkami, wiesz…)."
+                                       },
+                                       {
+                                           "x":  "I tak toczyło się moje życie dalej: znowu singiel, nowe mieszkanie, nowi przyjaciele. Mój ówczesny najlepszy przyjaciel Simon, jego brat Phillip i Basti. Do tego Franzi, dziewczyna Phillipa, i Mandy, jej kuzynka. Bardzo, bardzo dużo imprezowaliśmy, co najmniej trzy razy w tygodniu. Zacząłem dorabiać za barem w Delcie i w wolnym czasie też często tam bywaliśmy. Miałem klucz, a był tam basen – więc pływaliśmy, słuchaliśmy muzyki i robiliśmy własną małą imprezę. To był naprawdę szalony czas i korzystaliśmy razem z życia pełnymi garściami."
+                                       },
+                                       {
+                                           "x":  "W tygodniu dalej pracowałem na poczcie, aż dostałem termin powołania: zaraz po sylwestrze szedłem do Bundeswehry. Obok tego i tak dalej imprezowaliśmy – a Simon poznał Nadine Wollzifer (Polska!)."
+                                       },
+                                       {
+                                           "x":  "Oni dwoje mieli ze sobą coś przez krótki czas, ale jakoś bardziej interesowała się mną. Stało się to, co musiało się stać: my też mieliśmy coś ze sobą, i poszło dalej – byliśmy potajemnie razem. Właściwie między nami zawsze było jasne, że nie rusza się dziewczyny drugiego. Ale oni nigdy nie byli parą i spotkali się tylko dwa razy, więc myśleliśmy, że to w porządku. Musiałem powiedzieć o tym Simonowi i był wszystkim, tylko nie zachwycony. Przez chwilę mieliśmy z tego powodu spięcie, ale w końcu zrozumiał, że między nimi nic nie było, a my naprawdę się kochamy. Po jakimś czasie wszystko było dobrze i ona tak samo należała do paczki."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 20",
+                         "title":  "Parking przy Netto",
+                         "paras":  [
+                                       {
+                                           "x":  "W Bundeswehrze stacjonowałem w Kusel, około siedmiu godzin jazdy pociągiem, i dlatego byłem w domu tylko w weekendy. Po jakimś czasie miałem dziwne przeczucie, bo słyszałem, że w tygodniu spotyka się z innymi. Na początku nie chciałem w to wierzyć."
+                                       },
+                                       {
+                                           "x":  "W któryś weekend powiedziała, że musi iść do pracy, inaczej się nie da. Powiedziałem: w porządku. Potem musiałem pojechać na zakupy do Netto – i kogo widzę na parkingu, jak wsiada do auta pełnego facetów? Nadine! Nie mogłem w to uwierzyć. Przejrzałem jej telefon i okazało się, że cały czas pisała z innymi facetami i się z nimi spotykała – ładnie w tygodniu."
+                                       },
+                                       {
+                                           "x":  "Nie wiedziałem, co ze sobą zrobić. Mandy i Franzi chciały akurat jechać do McDonald’s, a poza mną nikt nie miał czasu. Tak więc po raz pierwszy byliśmy gdzieś we trójkę. Obie od razu powiedziały, że muszę się zemścić i z nią zerwać. Jednocześnie czułem jednak, że ze mną flirtują. Ale byłoby źle zaczynać teraz coś z Franzi. Phillip, brat Simona, był z nią już bardzo długo – nie mogłem tego zrobić. Mimo to we trójkę spotykaliśmy się coraz częściej, w końcu codziennie. Ale nic się nie działo."
+                                       },
+                                       {
+                                           "x":  "Potem rodzice Franzi wyjechali na urlop, a ona po raz pierwszy była sama w domu i miała sama o siebie dbać. Zapytała mnie, czy pójdziemy razem na zakupy i ugotujemy coś. Oczywiście się zgodziłem i robiliśmy tak codziennie. Po jedzeniu szliśmy do jej pokoju i oglądaliśmy telewizję. Zawsze się do mnie przytulała, ale między nami nic się nie działo."
+                                       },
+                                       {
+                                           "x":  "W pewnym momencie zaczęła pisać mi wieczorami, że taaak bardzo chciałaby ze mną uciec. Ta myśl brzmiała kusząco, ale nie mogłem zrobić tego Phillipowi. Byłem przywiązany do moich przyjaciół. W pewnym momencie nie byliśmy już we trójkę, tylko we czwórkę, bo dołączył Basti. Wkrótce zaczął coś mieć z Mandy, ale zauważył też, że Franzi chce ode mnie czegoś więcej. Miałem wrażenie, że rozmawia o tym z Simonem i Phillipem, ale nigdy nie usłyszałem tego bezpośrednio."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 21",
+                         "title":  "Cios znikąd",
+                         "paras":  [
+                                       {
+                                           "x":  "Po jakimś czasie poznałem kogoś na imprezie. Miała na imię Janina i od razu zostaliśmy parą. Bardzo się z tego cieszyłem, bo tym samym upadło też podejrzenie, że coś mam z Franzi. Częściej odpuszczałem imprezy i przez Janinę poznałem Markusa. Organizowaliśmy wieczory z grami z nim i jego dziewczyną i chodziliśmy we czwórkę na kolację."
+                                       },
+                                       {
+                                           "x":  "Simon często pisał do mnie, czy nie pójdziemy znowu poimprezować. Zgodziłem się i poszliśmy z Janiną. Moja stara paczka, Janina i ja – jakoś to była dziwna sytuacja. W ogóle się nią nie interesowali i nas ignorowali, a ja cały czas byłem z nią razem z innymi przyjaciółmi i kolegami z pracy."
+                                       },
+                                       {
+                                           "x":  "W pewnym momencie Phillip zapytał, czy mam chwilę, bo chce porozmawiać. Wtedy już wiedziałem: Basti nagadał bzdur – że coś miałem z Franzi. Odszedłem z nim na bok i wyjaśniłem mu, że nigdy nic nie było, że tylko od czasu do czasu byliśmy w McDonald’s, że teraz jestem z Janiną i nigdy niczego od Franzi nie chciałem. Zrozumiał i wszystko było w porządku. Podaliśmy sobie ręce i się uściskaliśmy."
+                                       },
+                                       {
+                                           "x":  "Kiedy się rozeszliśmy, nagle od tyłu doskoczył Basti, z całej siły uderzył mnie w nos i od razu uciekł na zewnątrz. Po prostu tchórzliwie uciekł. I nagle wszyscy inni też zniknęli. Koledzy przeszukali jeszcze całą Deltę, ale wszystkich już nie było. Zabrano mnie do szpitala, bo nos był całkiem krzywy i trzeba go było nastawić."
+                                       },
+                                       {
+                                           "x":  "Jeszcze kilka dni później pisałem do Simona i pozostałych, ale nikt już nie odpowiadał. W pewnym momencie zobaczyłem, jak przejeżdżają razem z Bastim autem, i wtedy wszystko zrozumiałem: zmanipulował wszystkich tak, że nie miałem już szans, żeby cokolwiek robić z moimi starymi przyjaciółmi. Od tej pory moje życie znów się zmieniło. Byłem z Janiną i dużo czasu spędzaliśmy z Markusem i jego dziewczyną."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 22",
+                         "title":  "Obietnica",
+                         "paras":  [
+                                       {
+                                           "x":  "Muszę tu niestety jeszcze raz cofnąć się w czasie, do okresu, zanim poznałem Janinę."
+                                       },
+                                       {
+                                           "x":  "Po roku czy dwóch nagle odezwała się do mnie Dani. Powiedziała, że jej mama ma raka i umiera. Przeprosiła za to, jak wszystko się wtedy potoczyło, ale potrzebuje pomocy – czy wezmę Lucę na kilka dni. Moja przeszłość dopadła mnie całkowicie, a ja powiedziałem: oczywiście."
+                                       },
+                                       {
+                                           "x":  "Przywiozła go do mnie i miałem go u siebie przez tydzień. W czwartek zapytała, czy pojadę z nią do hospicjum. To już nie potrwa długo, a jej mama chce ze mną porozmawiać. To był bardzo trudny krok, ale się zgodziłem."
+                                       },
+                                       {
+                                           "x":  "Pojechałem tam z Lucą i wszyscy byli na miejscu. Najpierw trochę spacerowaliśmy na zewnątrz, ale wyglądała zupełnie inaczej, niż ją znałem. Człowiek tuż przed śmiercią starzeje się niewiarygodnie szybko – jakby była o czterdzieści lat starsza. To był pierwszy szok. Pod koniec zapytała, czy mógłbym raz sam wejść z nią do pokoju umierających. Mówiła już tylko z wielkim trudem. Poprosiła, żebym podszedł bliżej, i pochyliłem się nad nią. Cicho powiedziała mi, że bardzo, bardzo przeprasza za to, jak wszystko się skończyło, że jestem fantastycznym ojcem i że mam dobrze zaopiekować się Dani i małym. Potem jeszcze raz mnie przytuliła. Dałem jej obietnicę i wyszedłem."
+                                       },
+                                       {
+                                           "x":  "Zabrałem Dani z powrotem, bo mieszkała w mieszkaniu swojej mamy, ponieważ sama nie miała już tutaj mieszkania. Wieczorem wszedłem jeszcze do środka, bo zapytała, czy chcę położyć Lucę spać – co oczywiście zrobiłem. Potem posiedzieliśmy jeszcze chwilę w salonie i rozmawialiśmy. Zaczęła płakać, a ja po prostu wziąłem ją w ramiona i pocieszałem. To była dziwna sytuacja i naprawdę zapytała mnie, czy chcę zostać. Powiedziałem tylko, że lepiej będzie, jeśli zaraz pójdę. To było dla mnie zupełnie nietypowe, ale tak wydawało się słuszniej. Potem przyszła jeszcze jej najlepsza przyjaciółka, która mieszkała obok, i dzięki Bogu mogłem pójść."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 23",
+                         "title":  "„Nie możesz być tatą”",
+                         "paras":  [
+                                       {
+                                           "x":  "Było dla mnie ważne, żebyśmy rozstali się w zgodzie i żebym mógł utrzymywać kontakt z Lucą, nawet jeśli tylko krótko. Byłem wtedy jeszcze w Bundeswehrze i dzwoniłem do niego zwykle w weekendy. Szło dobrze dokładnie przez miesiąc, aż znów zrobiło się dziwnie. W jego urodziny powiedziała, że on nie chce ze mną rozmawiać. Nie mogłem sobie tego wyobrazić i powiedziałem, że mimo to chcę z nim porozmawiać."
+                                       },
+                                       {
+                                           "x":  "Podszedł do telefonu i nie rozumiał, że dzwoni jego tata. Powtarzał w kółko: „Nie, tata siedzi tutaj” – miał na myśli jej nowego – „nie możesz być tatą, jesteś wujkiem”. Najwyraźniej tak mu to wbili do głowy. Uważałem, że to nie w porządku, zwłaszcza po wszystkim, co dla nich zrobiłem."
+                                       },
+                                       {
+                                           "x":  "To wszystko tak mnie psychicznie wykończyło, że stałem się niezdolny do służby i wysłano mnie do psychologa. Pilnie doradził mi, żebym zerwał kontakt i poczekał, aż Luca będzie wystarczająco duży, żeby samemu odbudować ten kontakt. Oczywiście nie chciałem tego słyszeć. Ale wytrwałem i więcej się nie odezwałem."
+                                       },
+                                       {
+                                           "x":  "Po miesiącu jednak spróbowałem jeszcze raz, ale zmieniła numer i założyła w urzędzie blokadę informacji, więc nie dostawałem już żadnych informacji, gdzie mieszkają ani co u nich słychać. Alimenty dostawała jako zaliczkę z urzędu, tak że ja musiałem płacić alimenty urzędowi – żebym także w ten sposób niczego się nie dowiedział."
+                                       },
+                                       {
+                                           "x":  "To było takie trudne. Masz dziecko, ale nic o nim nie wiesz – ani jak się czuje, nic. To jest prawie gorsze, niż gdyby dziecko umarło, bo nie ma się żadnej pewności."
+                                       },
+                                       {
+                                           "x":  "Bardzo ciężko sobie z tym radziłem. Piłem w tym czasie za dużo, żeby się znieczulić, i brałem narkotyki, żeby pozbyć się myśli. Raz trzeba było mnie ratować z mieszkania z powodu przedawkowania: Simon wyważył drzwi balkonowe i wszedł z lekarzem pogotowia, bo leżałem nieprzytomny na podłodze. To był moment, w którym przyjaciele pomogli mi się z tego podnieść – i udało się."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 24",
+                         "title":  "Janina",
+                         "paras":  [
+                                       {
+                                           "x":  "Teraz wróćmy do czasu z Janiną, kiedy miałem już tylko ją, Markusa i jego dziewczynę. Bardzo dużo razem robiliśmy, ale Janina miała jedną cechę, której nie lubiłem: dużo pisała w internecie ze swoimi byłymi i innymi mężczyznami i flirtowała, bo ciągle szukała potwierdzenia od obcych. Podobno nigdy by nic nie zrobiła, tylko flirtowała. Ale potrzebowała w życiu tego, żeby obcy prawili jej komplementy i chcieli od niej czegoś więcej."
+                                       },
+                                       {
+                                           "x":  "Dziś mam z tym nieco mniejszy problem, ale wciąż to dziwne uczucie, kiedy ktoś taki jest. Sprawa stawała się coraz bardziej skomplikowana, a ja coraz bardziej zazdrosny – przecież dopiero co przyłapałem Nadine na zdradzie, a w kwestii zaufania i tak byłem obciążony."
+                                       },
+                                       {
+                                           "x":  "Mimo to po jakimś czasie zamieszkaliśmy razem – akurat w domu, w którym kiedyś po raz pierwszy znów mieszkałem z mamą, dwa piętra nad nią. Mieszkaliśmy tam mniej więcej rok. Potem już nie mogłem. Szukałem z nią rozmowy, bo moja zazdrość stała się zbyt duża i wykańczało mnie to, że moje potwierdzenie jej nie wystarczało. Wtedy ona się ze mną rozstała."
+                                       },
+                                       {
+                                           "x":  "Tydzień później zacząłem pracę w Amazonie."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 25",
+                         "title":  "Amazon",
+                         "paras":  [
+                                       {
+                                           "x":  "Bum – znowu nowy etap życia. Utrzymałem kontakt z Markusem i czas imprez znów się zaczął, tym razem z Markusem i nowym kolegą z Amazona, który też miał na imię Markus. Ciągle Delta, każdy weekend, a czasem też w tygodniu."
+                                       },
+                                       {
+                                           "x":  "W Amazonie szło super. Poznałem tu Mirjam i bardzo szybko zostaliśmy parą. Przeprowadziłem się do świetnego mieszkania, w którym mieszkałem jako singiel i czułem się bardzo dobrze. Znałem sąsiadów – to przez nich w ogóle dostałem to mieszkanie – i codziennie spędzaliśmy razem czas."
+                                       },
+                                       {
+                                           "x":  "Przez pierwsze dwa miesiące pracowaliśmy w Amazonie codziennie po dwanaście godzin, także bez wynagrodzenia w niedzielę. Byliśmy mega zespołem i bardziej przypominało to czas wolny i spotkania z przyjaciółmi niż pracę."
+                                       },
+                                       {
+                                           "x":  "Mirjam była jednak też bardzo specyficzna i w pracy w pewnym momencie przestało się dobrze układać. Z zazdrości każdy mi mówił, że rzekomo ma coś ze wszystkimi. Znowu miałem problemy z zaufaniem i ta sprawa nie dawała mi spokoju. Jedno pociągnęło drugie i rozstałem się z nią. Ona nie mogła się z tym pogodzić i próbowała zrobić mi w pracy piekło. Nasz ówczesny Ops Manager Ralph Konen mi pomógł i ją powstrzymał. Wkrótce potem złożyła wypowiedzenie i nasze drogi rozeszły się na zawsze."
+                                       },
+                                       {
+                                           "x":  "Najzabawniejsze w tym wszystkim: menedżer, z którym rzekomo miała mnie zdradzać w czasie pracy, jest dziś jej mężem i mają dwoje dzieci."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 26",
+                         "title":  "Między pracą a imprezą",
+                         "paras":  [
+                                       {
+                                           "x":  "I znowu byłem sam, i znowu zaczął się czas pełen imprez. U mnie była już tylko praca i impreza na zmianę. A przecież właściwie wcale już tego tak nie chciałem – dużo bardziej chciałem w końcu poznać kogoś, z kim mogę założyć rodzinę."
+                                       },
+                                       {
+                                           "x":  "Jakoś znów nawiązałem kontakt z Nadine Wollzifer i weszliśmy w coś w rodzaju związku z rozsądku. Całkowicie bez zobowiązań – ale kiedy czuliśmy się samotni, spotykaliśmy się zwykle u niej i spędzaliśmy razem noc. W pewnym momencie zaczęliśmy też razem chodzić na zakupy, a ponieważ nie miała auta, zabierałem ją wszędzie. Jej rodzice bardzo mnie lubili i zapraszali mnie na każdą polską imprezę – a wszystkie były mocne! Niczego bardziej nie pragnęli, niż żebyśmy znów byli razem. Ja tego jednak nie chciałem, a ona podobno też nie."
+                                       },
+                                       {
+                                           "x":  "Z kilku nocy szybko zrobiło się kilka tygodni. W dzień byliśmy z obydwoma Markusami albo u nich, a wieczorami zawsze razem. Na imprezy też chodziliśmy razem – a jeśli ktoś z nas poznał kogoś tego wieczoru, było zupełnie w porządku, żeby wrócić z tą osobą do domu zamiast ze sobą. To naprawdę dobrze działało."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 27",
+                         "title":  "Loreen",
+                         "paras":  [
+                                       {
+                                           "x":  "I w pewnym momencie spotkałem Loreen w PM. Imprezowaliśmy i jeszcze tego samego wieczoru zostaliśmy parą. Musiałem jednak zabrać Nadine i Markusa do siebie i oboje jeszcze u mnie spali – ale nic się nie działo, w pełni profesjonalnie, i było dla nas jasne, że to prawdopodobnie ostatni raz w ten sposób."
+                                       },
+                                       {
+                                           "x":  "Następnego dnia znów spotkałem się z Loreen. Powiedziała mi, że na następny tydzień wzięła urlop, bo musiała jechać na uczelnię do Hamburga, i zapytała, czy pojadę z nią. Oczywiście chciałem i też wziąłem urlop. Zajęcia na uczelni potem odwołano – i polecieliśmy last minute na Majorkę."
+                                       },
+                                       {
+                                           "x":  "Od tej pory byliśmy parą, a jakiś czas później przeprowadziliśmy się na tym samym osiedlu do większego mieszkania. Moje życie znów się zmieniło, z nowymi przyjaciółmi i nową rodziną. Pobraliśmy się, zaplanowaliśmy kupno domu, a kiedy to wszystko było załatwione, zaplanowaliśmy pierwsze i drugie dziecko."
+                                       },
+                                       {
+                                           "x":  "Od tego momentu w moim życiu była już tylko jedna wielka zmiana – i zaczęła się dopiero niedawno."
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Rozdział 28",
+                         "title":  "Karolina",
+                         "paras":  [
+                                       {
+                                           "x":  "Poznałem tę cudowną Karolinę i wszystko było inaczej niż zwykle."
+                                       },
+                                       {
+                                           "x":  "Kompletnie wytrąciła mnie z równowagi i wywróciła wszystko we mnie do góry nogami. Jeszcze nigdy nie byłem nikomu tak szybko tak bliski i nigdy nie miałem takiego uczucia. Na początku byłem zupełnie zagubiony i nie potrafiłem tego zrozumieć – aż do momentu, w którym zaakceptowałem to, co mówią mi moje uczucia. Pozwoliłem prowadzić się sercu i teraz jesteśmy tam, gdzie jesteśmy: w bardzo wyjątkowej sytuacji, z bardzo wyjątkową kobietą."
+                                       },
+                                       {
+                                           "x":  "Nasze poznawanie się jest jak koło zębate, które obraca się coraz dalej, a mimo to zawsze do siebie pasuje. Czy po ludzku, czy namiętnie – wszystko taaak dobrze do siebie pasuje. I nawet jeśli właściwie wcale nie pasuje to do naszych żyć, a one są dokładnie przeciwne, to i tak pasuje idealnie."
+                                       },
+                                       {
+                                           "x":  "A historia o mnie toczy się dalej i pisze się dzień po dniu…"
+                                       }
+                                   ]
+                     },
+                     {
+                         "label":  "Posłowie",
+                         "title":  "Kilka ostatnich słów",
+                         "paras":  [
+                                       {
+                                           "x":  "Mam nadzieję, że spodobał Ci się ten szczegółowy wgląd w całe moje życie. Po fakcie przypomniało mi się jeszcze wiele innych rzeczy i historii, które chętnie bym jeszcze opisał. Ale wtedy musiałbym za bardzo skakać w czasie tam i z powrotem, a i tak pewnie miejscami jest to wystarczająco zagmatwane."
+                                       },
+                                       {
+                                           "x":  "Ten tekst kosztował mnie czasem naprawdę sporo, bo musiałem przypominać sobie swoją przeszłość – rzeczy, o których od lat nie myślałem."
+                                       },
+                                       {
+                                           "x":  "Wczoraj jeździliśmy jeszcze po Duisburgu i pokazałem Ci wszystko. Teraz masz do tego moją historię."
+                                       },
+                                       {
+                                           "x":  "Tęsknię za Tobą i mam nadzieję, że zobaczymy się bardzo szybko."
+                                       },
+                                       {
+                                           "x":  "Twój Marcel",
+                                           "k":  "sig"
+                                       }
+                                   ]
+                     }
+                 ]
+}

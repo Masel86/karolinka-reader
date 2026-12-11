@@ -1,0 +1,5 @@
+_dev/
+.wrangler/
+node_modules/
+*.log
+.dev.vars
