@@ -45,8 +45,8 @@ async function showLanding() {
       nameBtn.classList.add('pop');
       confetti.burst(nameRect(), 120);
     });
-    $('#enter').addEventListener('click', () => {
-      if (keyStore.get()) navigate('#/library');
+    $('#enter').addEventListener('click', async () => {
+      if (keyStore.get() || !(await codeRequired())) navigate('#/library');
       else openGate('');
     });
   }
@@ -70,6 +70,16 @@ async function showLanding() {
 /* ------------------------------------------------------------------ */
 /* Zugangscode                                                         */
 /* ------------------------------------------------------------------ */
+
+// Fragt den Server, ob ein Zugangscode nötig ist (nur wenn dort READER_KEY gesetzt ist)
+async function codeRequired() {
+  try {
+    const res = await fetch('/api/ping', { headers: { 'x-reader-key': '' }, cache: 'no-store' });
+    return res.status === 401;
+  } catch (e) {
+    return false; // offline: die Bibliothek zeigt dann den Hinweis
+  }
+}
 
 function openGate(msg) {
   gateMsg.textContent = msg || '';
@@ -96,11 +106,7 @@ gateForm.addEventListener('submit', async (e) => {
   } catch (err) {
     if (err.status === 401) return; // 'kr-auth-fail' zeigt die Meldung
     keyStore.clear();
-    if (err.code === 'no-key-configured') {
-      gateMsg.textContent = 'Die Seite ist noch nicht fertig eingerichtet: Die Variable READER_KEY fehlt in Cloudflare.';
-    } else {
-      gateMsg.textContent = 'Keine Verbindung. Brak połączenia.';
-    }
+    gateMsg.textContent = 'Keine Verbindung. Brak połączenia.';
   }
 });
 
@@ -236,14 +242,9 @@ function route() {
   const h = location.hash;
   const m = /^#\/read\/(de|pl)$/.exec(h);
   if (reader && !m) closeReader();
-  if (m) {
-    if (!keyStore.get()) return navigate('#/');
-    return openBook(m[1]);
-  }
-  if (h === '#/library') {
-    if (!keyStore.get()) return navigate('#/');
-    return showLibrary();
-  }
+  // Ist ein Code nötig, antwortet der Server mit 401 und 'kr-auth-fail' führt zur Eingabe zurück.
+  if (m) return openBook(m[1]);
+  if (h === '#/library') return showLibrary();
   return showLanding();
 }
 

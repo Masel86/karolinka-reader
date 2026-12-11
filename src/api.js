@@ -5,8 +5,8 @@
 //   GET  /api/state/:id     Lesestand + Markierungen/Notizen
 //   PUT  /api/state/:id     Stand zusammenführen und speichern
 //
-// Jede Anfrage braucht den Header  x-reader-key  (URL-kodiert) = Secret READER_KEY.
-// Die Bücher liegen nur hier im Server-Code und sind ohne Code nicht abrufbar.
+// Optionaler Schutz: Ist das Secret READER_KEY gesetzt, braucht jede Anfrage den Header
+// x-reader-key (URL-kodiert) mit diesem Code. Ohne Secret ist die Seite offen.
 // Notizen liegen im KV-Speicher (Binding "STATE").
 
 import { cleanState, emptyState, mergeState } from '../public/js/merge.js';
@@ -49,9 +49,10 @@ async function checkKey(request, env) {
 }
 
 export async function handleApi(request, env, parts) {
+  // Ist kein READER_KEY eingerichtet, ist die Seite offen (ohne Code erreichbar).
+  // Sobald das Secret READER_KEY gesetzt ist, verlangt jede Anfrage den Code.
   const ok = await checkKey(request, env);
-  if (ok === null) return json({ error: 'no-key-configured' }, 503);
-  if (!ok) {
+  if (ok === false) {
     await new Promise((r) => setTimeout(r, 400)); // bremst Raten
     return json({ error: 'bad-key' }, 401);
   }
@@ -60,7 +61,7 @@ export async function handleApi(request, env, parts) {
   const method = request.method;
 
   if (route === 'ping' && method === 'GET') {
-    return json({ ok: true, kv: Boolean(env.STATE) });
+    return json({ ok: true, kv: Boolean(env.STATE), open: ok === null });
   }
 
   if (route === 'book' && Object.hasOwn(BOOKS, id)) {

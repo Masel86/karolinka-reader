@@ -16,8 +16,8 @@ Markierungen und Notizen, die auf allen Geräten gleich sind.
 | `data/de.json`, `data/pl.json` | Die Bücher |
 | `tools/docx-to-json.ps1` | Wandelt die Word-Dateien in `data/*.json` um |
 
-Die Bücher liegen **nicht** öffentlich auf der Seite. Der Server gibt sie nur heraus, wenn der richtige
-Zugangscode mitgeschickt wird.
+Die Bücher liegen nicht als Dateien auf der Seite. Der Server liefert sie über `/api/book/...` aus, bei gesetztem
+`READER_KEY` nur mit dem richtigen Code.
 
 ## Einrichten (einmalig)
 
@@ -25,10 +25,12 @@ Zugangscode mitgeschickt wird.
 2. **Cloudflare → Compute → Workers & Pages → Create application → Import a repository** und das Repository wählen.
    Project name: `karolinka-reader`. Build command: leer. Deploy command: `npx wrangler deploy`. **Deploy**.
    Den Speicher `STATE` legt Cloudflare dabei automatisch an.
-3. **Zugangscode:** Worker `karolinka-reader` → Settings → Variables and Secrets → Add → Name `READER_KEY`,
-   Typ **Secret**, Wert = dein Code (mindestens 12 Zeichen). Danach speichern und deployen.
-4. Auf dem Handy `https://karolinka-reader.<dein-name>.workers.dev/#k=DEINCODE` einmal öffnen.
-   Der Code wird auf dem Gerät gespeichert. Alternativ den Code beim ersten Klick auf „Do mojej historii“ eintippen.
+3. **Zugangscode (optional):** Standardmäßig ist die Seite **offen**: Wer den Link kennt, kann lesen.
+   Zum Absichern: Worker `karolinka-reader` → Settings → Variables and Secrets → Add → Name `READER_KEY`,
+   Typ **Secret**, Wert = dein Code (mindestens 12 Zeichen), dann deployen. Ab dann fragt die Seite
+   einmal pro Gerät nach dem Code. Alternativ per Terminal: `npx wrangler secret put READER_KEY`.
+   Mit dem Link `https://<adresse>/#k=DEINCODE` wird der Code auf dem Gerät gespeichert.
+4. Adresse öffnen: `https://karolinka-reader.<dein-name>.workers.dev`
 ## Bücher ändern
 
 ```
