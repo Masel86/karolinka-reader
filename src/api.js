@@ -1,17 +1,17 @@
-// Cloudflare Pages Function: alles unter /api/...
+// Server-Teil: alles unter /api/...
 //
 //   GET  /api/ping          Prüft den Zugangscode (und ob der Speicher verbunden ist)
 //   GET  /api/book/:id      Buchtext (id = de | pl)
 //   GET  /api/state/:id     Lesestand + Markierungen/Notizen
 //   PUT  /api/state/:id     Stand zusammenführen und speichern
 //
-// Jede Anfrage braucht den Header  x-reader-key  (URL-kodiert) = Umgebungsvariable READER_KEY.
+// Jede Anfrage braucht den Header  x-reader-key  (URL-kodiert) = Secret READER_KEY.
 // Die Bücher liegen nur hier im Server-Code und sind ohne Code nicht abrufbar.
 // Notizen liegen im KV-Speicher (Binding "STATE").
 
-import { cleanState, emptyState, mergeState } from '../../public/js/merge.js';
-import de from '../../data/de.json';
-import pl from '../../data/pl.json';
+import { cleanState, emptyState, mergeState } from '../public/js/merge.js';
+import de from '../data/de.json';
+import pl from '../data/pl.json';
 
 const BOOKS = { de, pl };
 const MAX_BODY = 400 * 1024;
@@ -48,7 +48,7 @@ async function checkKey(request, env) {
   return diff === 0;
 }
 
-export async function onRequest({ request, env, params }) {
+export async function handleApi(request, env, parts) {
   const ok = await checkKey(request, env);
   if (ok === null) return json({ error: 'no-key-configured' }, 503);
   if (!ok) {
@@ -56,7 +56,6 @@ export async function onRequest({ request, env, params }) {
     return json({ error: 'bad-key' }, 401);
   }
 
-  const parts = Array.isArray(params.path) ? params.path : [params.path];
   const [route, id] = parts;
   const method = request.method;
 
@@ -72,7 +71,7 @@ export async function onRequest({ request, env, params }) {
   if (route === 'state' && Object.hasOwn(BOOKS, id)) {
     if (!env.STATE) return json({ error: 'kv-missing' }, 503);
     const key = 'state:' + id;
-    const stored = cleanState(await env.STATE.get(key, 'json').catch(() => null) || emptyState());
+    const stored = cleanState((await env.STATE.get(key, 'json').catch(() => null)) || emptyState());
 
     if (method === 'GET') return json(stored);
 

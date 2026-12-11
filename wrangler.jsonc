@@ -1,0 +1,13 @@
+{
+  // Cloudflare Worker "karolinka-reader": statische Seite aus public/ + Server-Teil unter /api/*
+  "name": "karolinka-reader",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  // Speicher für Notizen und Lesestand. Ohne "id" legt Cloudflare ihn beim ersten Deploy automatisch an.
+  "kv_namespaces": [{ "binding": "STATE" }]
+}
