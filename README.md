@@ -51,6 +51,22 @@ Der Lesestand rechnet den Prozentwert beim nächsten Öffnen neu.
 
 Sicherung der Notizen vorab (Seite offen, kein Code): `https://<adresse>/api/state/pl` und `/api/state/de` im Browser öffnen
 und das JSON speichern.
+## Fotos
+
+Auf der Bibliothek-Seite gibt es unter den Büchern die Karte „Zdjęcia“. Dort lassen sich Fotos mit einem kurzen Text
+hochladen, ansehen, im Text ändern und löschen. Das Foto wird auf dem Handy auf höchstens 1600 Pixel verkleinert
+(JPEG), dazu ein Vorschaubild mit 480 Pixeln. Gespeichert wird im gleichen Cloudflare-Speicher (KV) wie die Notizen:
+
+| Schlüssel | Inhalt |
+|---|---|
+| `pm:<id>` | Eintrag, Text und Maße stehen in den Metadaten (Liste mit einer Abfrage) |
+| `pf:<id>` | großes Bild |
+| `pt:<id>` | Vorschaubild |
+
+Grenzen: höchstens 300 Fotos, je höchstens 2 MB (kostenloser Speicher: 1 GB, 1000 Schreibvorgänge pro Tag; ein Foto
+braucht 3). Ohne `READER_KEY` kann jeder mit dem Link Fotos hochladen. Wer das nicht will, setzt das Secret (siehe oben).
+Der Speicher zeigt neue Einträge teils erst nach bis zu einer Minute in der Liste, deshalb merkt sich das Gerät fünf Minuten lang,
+was es zuletzt hinzugefügt, geändert oder gelöscht hat.
 ## Lokal testen
 
 ```

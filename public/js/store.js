@@ -57,6 +57,48 @@ export class ApiError extends Error {
   }
 }
 
+// Bilder holen (mit Zugangscode im Kopf, daher als Blob statt <img src>)
+export async function apiBlob(path, { timeout = 30000 } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeout);
+  try {
+    const res = await fetch('/api/' + path, { headers: { 'x-reader-key': encodeURIComponent(keyStore.get()) }, signal: ctrl.signal });
+    if (res.status === 401) {
+      keyStore.clear();
+      window.dispatchEvent(new Event('kr-auth-fail'));
+      throw new ApiError(401, 'bad-key');
+    }
+    if (!res.ok) throw new ApiError(res.status);
+    return await res.blob();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Bilddatei senden
+export async function apiUpload(path, blob, { timeout = 90000 } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeout);
+  try {
+    const res = await fetch('/api/' + path, {
+      method: 'PUT',
+      headers: { 'x-reader-key': encodeURIComponent(keyStore.get()), 'content-type': 'image/jpeg' },
+      body: blob,
+      signal: ctrl.signal,
+    });
+    const data = await res.json().catch(() => null);
+    if (res.status === 401) {
+      keyStore.clear();
+      window.dispatchEvent(new Event('kr-auth-fail'));
+      throw new ApiError(401, 'bad-key');
+    }
+    if (!res.ok) throw new ApiError(res.status, data && data.error);
+    return data;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export async function api(path, { method = 'GET', body, keepalive = false, timeout = 8000 } = {}) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeout);

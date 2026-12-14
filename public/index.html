@@ -50,6 +50,64 @@
   <a class="lib-home" href="#/">❧</a>
 </section>
 
+<!-- Fotos -->
+<section id="v-photos" class="view photos-view" hidden>
+  <header class="ph-head">
+    <button type="button" class="ib" id="ph-back" aria-label="Zurück / Wróć">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="ph-title"><h1>Zdjęcia</h1><p>Fotos</p></div>
+    <button type="button" class="btn-gold ph-add" id="ph-add">+ Dodaj · Hinzufügen</button>
+  </header>
+  <p id="ph-status" class="ph-status"></p>
+  <div id="ph-grid" class="ph-grid"></div>
+  <p id="ph-empty" class="ph-empty" hidden>Tu pojawią się Twoje zdjęcia.<br>Hier erscheinen deine Fotos.</p>
+  <input id="ph-file" type="file" accept="image/*" multiple hidden>
+
+  <div id="ph-up" class="modal" hidden>
+    <div class="modal-card ph-upcard">
+      <h2>Nowe zdjęcie</h2>
+      <p class="muted">Neues Foto</p>
+      <img id="up-prev" class="up-prev" alt="">
+      <textarea id="up-cap" class="ph-textarea" rows="3" maxlength="300" placeholder="Napisz kilka słów… · Ein paar Worte…"></textarea>
+      <p id="up-msg" class="gate-msg" role="alert"></p>
+      <div class="ph-btnrow">
+        <button type="button" id="up-cancel" class="btn-ghost">Anuluj · Abbrechen</button>
+        <button type="button" id="up-save" class="btn-gold">Zapisz · Speichern</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="ph-view" class="viewer" hidden>
+    <div class="pv-top">
+      <button type="button" class="ib" id="pv-close" aria-label="Zamknij / Schließen">✕</button>
+      <span id="pv-count" class="pv-count"></span>
+      <span id="pv-date" class="pv-date"></span>
+    </div>
+    <div id="pv-stage" class="pv-stage">
+      <button type="button" class="pv-nav prev" id="pv-prev" aria-label="Poprzednie">‹</button>
+      <img id="pv-img" class="pv-img" alt="">
+      <button type="button" class="pv-nav next" id="pv-next" aria-label="Następne">›</button>
+    </div>
+    <div class="pv-bottom">
+      <div id="pv-view">
+        <p id="pv-text" class="pv-text"></p>
+        <div class="pv-actions">
+          <button type="button" class="btn-ghost" id="pv-edit">✎ Edytuj · Bearbeiten</button>
+          <button type="button" class="btn-ghost danger" id="pv-del">Usuń · Löschen</button>
+        </div>
+      </div>
+      <div id="pv-capbox" hidden>
+        <textarea id="pv-captext" class="ph-textarea" rows="3" maxlength="300" placeholder="Napisz kilka słów… · Ein paar Worte…"></textarea>
+        <div class="pv-actions">
+          <button type="button" class="btn-ghost" id="pv-capcancel">Anuluj · Abbrechen</button>
+          <button type="button" class="btn-gold" id="pv-capsave">Zapisz · Speichern</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- Leser -->
 <section id="v-reader" class="view reader" data-theme="light" hidden>
   <div id="stage" class="stage"></div>

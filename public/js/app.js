@@ -2,10 +2,11 @@ import { Confetti } from './confetti.js';
 import { api, keyStore, prefs, loadBook, Sync, localProgress, refreshProgress } from './store.js';
 import { BOOKS, T } from './i18n.js';
 import { Reader } from './reader.js';
+import { Photos } from './photos.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 
-const views = { landing: $('#v-landing'), library: $('#v-library'), reader: $('#v-reader') };
+const views = { landing: $('#v-landing'), library: $('#v-library'), reader: $('#v-reader'), photos: $('#v-photos') };
 const gate = $('#gate');
 const gateForm = $('#gate-form');
 const gateCode = $('#gate-code');
@@ -15,6 +16,8 @@ let confetti = null;
 let introDone = false;
 let reader = null;
 let kvKnown = null; // true | false | null (unbekannt)
+let photos = null;
+let photoCount = null; // Anzahl Fotos (null = unbekannt)
 
 function show(name) {
   for (const [key, v] of Object.entries(views)) v.hidden = key !== name;
@@ -154,6 +157,30 @@ function renderCards() {
     a.append(tag, title, sub, orn, foot, bar);
     wrap.append(a);
   }
+  wrap.append(photoCard());
+}
+
+function photoCard() {
+  const a = document.createElement('a');
+  a.className = 'card photos';
+  a.href = '#/photos';
+  const tag = document.createElement('span');
+  tag.className = 'card-tag';
+  tag.textContent = 'Fotos';
+  const title = document.createElement('span');
+  title.className = 'card-title';
+  title.textContent = 'Zdjęcia';
+  const sub = document.createElement('span');
+  sub.className = 'card-sub';
+  sub.textContent = 'Fotos mit kleinen Notizen';
+  const orn = document.createElement('span');
+  orn.className = 'card-orn';
+  orn.textContent = '❧';
+  const foot = document.createElement('span');
+  foot.className = 'card-foot';
+  foot.textContent = photoCount ? photoCount + ' · Zobacz i dodaj · Ansehen & hinzufügen' : 'Zobacz i dodaj · Ansehen & hinzufügen';
+  a.append(tag, title, sub, orn, foot);
+  return a;
 }
 
 async function showLibrary() {
@@ -165,11 +192,32 @@ async function showLibrary() {
     const info = await api('ping', { timeout: 6000 });
     kvKnown = Boolean(info && info.kv);
     if (!kvKnown) note.textContent = 'Synchronizacja nie jest włączona · Synchronisation ist nicht eingerichtet';
-    else await Promise.all(BOOKS.map((b) => refreshProgress(b.id).catch(() => null)));
+    else {
+      await Promise.all(BOOKS.map((b) => refreshProgress(b.id).catch(() => null)));
+      try {
+        const res = await api('photos', { timeout: 6000 });
+        photoCount = (res.photos || []).length;
+      } catch (e) {
+        photoCount = null;
+      }
+    }
     if (document.body.dataset.view === 'library') renderCards();
   } catch (e) {
     if (e.status !== 401) note.textContent = 'Brak połączenia · Keine Verbindung';
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Fotos                                                               */
+/* ------------------------------------------------------------------ */
+
+async function showPhotos() {
+  show('photos');
+  if (!photos) {
+    photos = new Photos(views.photos);
+    $('#ph-back').addEventListener('click', () => navigate('#/library'));
+  }
+  await photos.open();
 }
 
 /* ------------------------------------------------------------------ */
@@ -242,9 +290,11 @@ function route() {
   const h = location.hash;
   const m = /^#\/read\/(de|pl)$/.exec(h);
   if (reader && !m) closeReader();
+  if (photos && h !== '#/photos') photos.close();
   // Ist ein Code nötig, antwortet der Server mit 401 und 'kr-auth-fail' führt zur Eingabe zurück.
   if (m) return openBook(m[1]);
   if (h === '#/library') return showLibrary();
+  if (h === '#/photos') return showPhotos();
   return showLanding();
 }
 
