@@ -93,7 +93,7 @@ export async function loadBook(id) {
   } catch (e) {
     if (e.status === 401) throw e;
     const cached = lsJSON(cacheKey);
-    if (cached && Array.isArray(cached.chapters)) return cached;
+    if (cached && Array.isArray(cached.chapters)) return { ...cached, fromCache: true };
     throw e;
   }
 }

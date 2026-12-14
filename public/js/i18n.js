@@ -32,6 +32,7 @@ export const T = {
     loadError: 'Nie udało się wczytać książki.',
     edit: 'Edytuj',
     marked: 'Zaznaczono',
+    lostSpot: 'Ten fragment tekstu został zmieniony – notatka została zachowana.',
   },
   de: {
     back: 'Zurück zur Bibliothek',
@@ -65,6 +66,7 @@ export const T = {
     loadError: 'Das Buch konnte nicht geladen werden.',
     edit: 'Bearbeiten',
     marked: 'Markiert',
+    lostSpot: 'Diese Textstelle wurde geändert – die Notiz bleibt erhalten.',
   },
 };
 

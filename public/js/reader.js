@@ -2,6 +2,7 @@
 // Lesestand, Markierungen und Notizen.
 import { T } from './i18n.js';
 import { newId } from './store.js';
+import { healHighlights } from './anchors.js';
 
 const FONT_SIZES = [16, 17.5, 19, 21, 23, 26];
 const COLOR_KEYS = ['y', 'g', 'p', 'b'];
@@ -62,9 +63,23 @@ export class Reader {
   /* Start und Ende                                                      */
   /* ------------------------------------------------------------------ */
 
+  // Prüft, ob alle Markierungen noch auf ihrem Text sitzen (das Buch kann erweitert oder
+  // geändert worden sein) und setzt sie bei Bedarf neu. Notizen gehen dabei nie verloren.
+  healAnchors() {
+    this.lost = new Set();
+    if (this.book.fromCache) return; // alter Zwischenspeicher: nicht daran messen
+    const res = healHighlights(this.book, this.sync.liveHighlights());
+    for (const m of res.moved) {
+      const h = this.sync.state.hl[m.id];
+      if (h) this.sync.upsertHl({ ...h, c: m.c, s: m.s });
+    }
+    this.lost = new Set(res.lost);
+  }
+
   async init(start) {
     this.applyPrefs();
     this.setupChrome();
+    this.healAnchors();
     await this.loadFonts();
     this.layout();
     const c = start ? Math.min(Math.max(0, start.c), this.sections.length - 1) : 0;
@@ -72,6 +87,11 @@ export class Reader {
     this.stage.replaceChildren(built.el);
     this.cur = built;
     this.afterShow(false);
+    // Bei erweitertem Buch stimmt der gespeicherte Prozentwert nicht mehr: neu berechnen
+    if (start && c > 0) {
+      const pos = this.positionNow();
+      if (Math.abs(pos.pct - (start.pct || 0)) > 0.3) this.sync.setProgress(pos);
+    }
     this.bindEvents();
     this.showBars();
     this.barTimer = setTimeout(() => this.hideBars(), 2600);
@@ -305,7 +325,7 @@ export class Reader {
   hlIndex(c) {
     const map = new Map();
     for (const h of this.sync.liveHighlights()) {
-      if (h.c !== c) continue;
+      if (h.c !== c || this.lost.has(h.id)) continue;
       for (const [p, a, b] of h.s) {
         if (!map.has(p)) map.set(p, []);
         map.get(p).push({ id: h.id, a, b, col: h.col, note: Boolean(h.n), ts: h.ts });
@@ -657,6 +677,7 @@ export class Reader {
     if (!sel) return;
     const h = { id: newId(), c: sel.c, s: sel.segs, q: sel.q, n: '', col, ts: Date.now() };
     this.sync.upsertHl(h);
+    this.lost.delete(h.id);
     getSelection().removeAllRanges();
     this.hideSelbar();
     this.repaintCurrent();
@@ -723,23 +744,29 @@ export class Reader {
 
   sheetNotes() {
     const body = el('div', 'sheet-body');
+    // Markierungen, deren Textstelle sich geändert hat, bleiben mit Notiz in der Liste
     const list = this.sync
       .liveHighlights()
-      .filter((h) => this.sections[h.c])
       .sort((a, b) => a.c - b.c || a.s[0][0] - b.s[0][0] || a.s[0][1] - b.s[0][1]);
     if (!list.length) body.append(el('p', 'empty', this.t.noNotes));
     for (const h of list) {
-      const sec = this.sections[h.c];
+      const isLost = this.lost.has(h.id);
+      const sec = this.sections[h.c] || this.sections[0];
       const row = el('div', 'nrow');
       const main = el('button', 'nmain');
       main.type = 'button';
       const where = el('span', 'nwhere');
-      where.append(el('span', 'nchip c-' + h.col), document.createTextNode((sec.label ? sec.label + ' · ' : '') + sec.title));
+      // Bei verlorener Stelle ist das gespeicherte Kapitel nicht verlässlich: keinen Kapitelnamen zeigen
+      where.append(el('span', 'nchip c-' + h.col), document.createTextNode(isLost ? '—' : (sec.label ? sec.label + ' · ' : '') + sec.title));
       main.append(where, el('span', 'nquote', h.q));
+      if (isLost) main.append(el('span', 'nlost', this.t.lostSpot));
       if (h.n) main.append(el('span', 'nnote', h.n));
       main.addEventListener('click', () => {
-        this.closeSheet();
-        this.jumpTo(h.c, h.s[0][0], h.s[0][1]);
+        if (isLost) this.sheetNote(h.id, false);
+        else {
+          this.closeSheet();
+          this.jumpTo(h.c, h.s[0][0], h.s[0][1]);
+        }
       });
       const edit = el('button', 'ib nedit', '✎');
       edit.type = 'button';

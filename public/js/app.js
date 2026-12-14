@@ -212,7 +212,7 @@ async function openBook(id) {
     return;
   }
   const prog = sync.state.progress;
-  const start = prog ? { c: prog.c, p: prog.p, o: prog.o } : null;
+  const start = prog ? { c: prog.c, p: prog.p, o: prog.o, pct: prog.pct } : null;
   reader = new Reader({
     root: views.reader,
     book,
