@@ -3,10 +3,11 @@ import { api, keyStore, prefs, loadBook, Sync, localProgress, refreshProgress } 
 import { BOOKS, T } from './i18n.js';
 import { Reader } from './reader.js';
 import { Photos } from './photos.js';
+import { Gift } from './gift.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 
-const views = { landing: $('#v-landing'), library: $('#v-library'), reader: $('#v-reader'), photos: $('#v-photos') };
+const views = { landing: $('#v-landing'), library: $('#v-library'), reader: $('#v-reader'), photos: $('#v-photos'), gift: $('#v-gift') };
 const gate = $('#gate');
 const gateForm = $('#gate-form');
 const gateCode = $('#gate-code');
@@ -18,6 +19,7 @@ let reader = null;
 let kvKnown = null; // true | false | null (unbekannt)
 let photos = null;
 let photoCount = null; // Anzahl Fotos (null = unbekannt)
+let gift = null;
 
 function show(name) {
   for (const [key, v] of Object.entries(views)) v.hidden = key !== name;
@@ -158,6 +160,7 @@ function renderCards() {
     wrap.append(a);
   }
   wrap.append(photoCard());
+  wrap.append(giftCard());
 }
 
 function photoCard() {
@@ -179,6 +182,30 @@ function photoCard() {
   const foot = document.createElement('span');
   foot.className = 'card-foot';
   foot.textContent = photoCount ? photoCount + ' · Zobacz i dodaj · Ansehen & hinzufügen' : 'Zobacz i dodaj · Ansehen & hinzufügen';
+  a.append(tag, title, sub, orn, foot);
+  return a;
+}
+
+function giftCard() {
+  const a = document.createElement('a');
+  a.className = 'card gift';
+  a.href = '#/gift';
+  const tag = document.createElement('span');
+  tag.className = 'card-tag';
+  tag.textContent = 'Prezent';
+  const title = document.createElement('span');
+  title.className = 'card-title';
+  title.textContent = 'Für Karolina';
+  const sub = document.createElement('span');
+  sub.className = 'card-sub';
+  sub.textContent = 'Dla Karoliny';
+  const orn = document.createElement('span');
+  orn.className = 'card-orn';
+  orn.innerHTML =
+    '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="19" width="36" height="25" rx="2" fill="#e9c46a"/><rect x="3" y="13" width="42" height="9" rx="2" fill="#f3d58a"/><rect x="21" y="13" width="6" height="31" fill="#b3243f"/><path d="M24 13C16 3 8 6 11 11c2 3 9 2 13 2zM24 13c8-10 16-7 13-2-2 3-9 2-13 2z" fill="none" stroke="#b3243f" stroke-width="3" stroke-linejoin="round"/></svg>';
+  const foot = document.createElement('span');
+  foot.className = 'card-foot';
+  foot.textContent = 'Otwórz · Öffnen';
   a.append(tag, title, sub, orn, foot);
   return a;
 }
@@ -218,6 +245,19 @@ async function showPhotos() {
     $('#ph-back').addEventListener('click', () => navigate('#/library'));
   }
   await photos.open();
+}
+
+/* ------------------------------------------------------------------ */
+/* Geschenk                                                            */
+/* ------------------------------------------------------------------ */
+
+function showGift() {
+  show('gift');
+  if (!gift) {
+    gift = new Gift(views.gift, new Confetti($('#confetti')));
+    $('#gf-back').addEventListener('click', () => navigate('#/library'));
+  }
+  gift.open();
 }
 
 /* ------------------------------------------------------------------ */
@@ -291,10 +331,12 @@ function route() {
   const m = /^#\/read\/(de|pl)$/.exec(h);
   if (reader && !m) closeReader();
   if (photos && h !== '#/photos') photos.close();
+  if (gift && h !== '#/gift') gift.close();
   // Ist ein Code nötig, antwortet der Server mit 401 und 'kr-auth-fail' führt zur Eingabe zurück.
   if (m) return openBook(m[1]);
   if (h === '#/library') return showLibrary();
   if (h === '#/photos') return showPhotos();
+  if (h === '#/gift') return showGift();
   return showLanding();
 }
 
