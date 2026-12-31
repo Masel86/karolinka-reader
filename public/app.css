@@ -29,6 +29,11 @@ body[data-view='landing'] #confetti { display: block; }
   animation: breathe 6s ease-in-out infinite;
 }
 @keyframes breathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+.landing.locked .glow, .landing.locked .landing-inner { filter: blur(7px); pointer-events: none; -webkit-user-select: none; user-select: none; transition: filter 0.7s; }
+.landing .glow, .landing .landing-inner { transition: filter 0.7s; }
+.modal.pin { place-items: end center; padding-bottom: max(24px, calc(env(safe-area-inset-bottom) + 6vh)); z-index: 90; background: rgba(10, 4, 8, 0.2); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.modal.pin.shake .modal-card { animation: shake 0.4s; }
+@keyframes shake { 0%, 100% { transform: none; } 20% { transform: translateX(-9px); } 40% { transform: translateX(8px); } 60% { transform: translateX(-6px); } 80% { transform: translateX(4px); } }
 .landing-inner {
   position: relative; text-align: center;
   display: flex; flex-direction: column; align-items: center; gap: 1.7rem;

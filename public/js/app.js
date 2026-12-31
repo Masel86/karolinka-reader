@@ -21,6 +21,55 @@ let photos = null;
 let photoCount = null; // Anzahl Fotos (null = unbekannt)
 let gift = null;
 
+/* ------------------------------------------------------------------ */
+/* Passwort-Sperre (nur Sichtschutz auf diesem Gerät, kein Server-Schutz) */
+/* ------------------------------------------------------------------ */
+
+const PIN = '1113';
+const PIN_KEY = 'kr.pin';
+const pinBox = $('#pin');
+const pinForm = $('#pin-form');
+const pinCode = $('#pin-code');
+const pinMsg = $('#pin-msg');
+
+function unlocked() {
+  try {
+    return localStorage.getItem(PIN_KEY) === '1';
+  } catch (e) {
+    return sessionStorage.getItem(PIN_KEY) === '1';
+  }
+}
+
+function rememberUnlock() {
+  try {
+    localStorage.setItem(PIN_KEY, '1');
+  } catch (e) {
+    try {
+      sessionStorage.setItem(PIN_KEY, '1');
+    } catch (e2) {
+      /* egal */
+    }
+  }
+}
+
+pinForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (pinCode.value.trim() === PIN) {
+    rememberUnlock();
+    pinBox.hidden = true;
+    pinCode.value = '';
+    pinMsg.textContent = '';
+    route();
+  } else {
+    pinMsg.textContent = 'Złe hasło · Falsches Passwort';
+    pinCode.value = '';
+    pinBox.classList.remove('shake');
+    void pinBox.offsetWidth;
+    pinBox.classList.add('shake');
+    pinCode.focus();
+  }
+});
+
 function show(name) {
   for (const [key, v] of Object.entries(views)) v.hidden = key !== name;
   document.body.dataset.view = name;
@@ -41,6 +90,10 @@ function nameRect() {
 
 async function showLanding() {
   show('landing');
+  const lock = !unlocked();
+  views.landing.classList.toggle('locked', lock);
+  pinBox.hidden = !lock;
+  if (lock) setTimeout(() => pinCode.focus(), 80);
   if (!confetti) {
     confetti = new Confetti($('#confetti'));
     const nameBtn = $('#name');
@@ -55,6 +108,7 @@ async function showLanding() {
       else openGate('');
     });
   }
+  if (lock) return;
   if (!introDone) {
     introDone = true;
     try {
@@ -328,6 +382,12 @@ async function openBook(id) {
 
 function route() {
   const h = location.hash;
+  if (!unlocked()) {
+    if (reader) closeReader();
+    if (photos) photos.close();
+    if (gift) gift.close();
+    return showLanding();
+  }
   const m = /^#\/read\/(de|pl)$/.exec(h);
   if (reader && !m) closeReader();
   if (photos && h !== '#/photos') photos.close();

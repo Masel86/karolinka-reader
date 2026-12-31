@@ -28,6 +28,17 @@
   </div>
 </main>
 
+<!-- Passwort-Sperre über der unscharfen Startseite -->
+<div id="pin" class="modal pin" hidden>
+  <form id="pin-form" class="modal-card" autocomplete="off">
+    <h2>Hasło</h2>
+    <p class="muted">Passwort</p>
+    <input id="pin-code" name="pin" type="password" inputmode="numeric" pattern="[0-9]*" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Hasło / Passwort">
+    <p id="pin-msg" class="gate-msg" role="alert"></p>
+    <button class="btn-gold" type="submit">Wejdź · Weiter</button>
+  </form>
+</div>
+
 <!-- Zugangscode -->
 <div id="gate" class="modal" hidden>
   <form id="gate-form" class="modal-card" autocomplete="on">
